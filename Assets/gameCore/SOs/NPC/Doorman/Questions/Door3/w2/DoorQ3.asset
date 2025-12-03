@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56e4fd45da3359641aaab0a7a9aa4bd7, type: 3}
+  m_Name: DoorQ3
+  m_EditorClassIdentifier: 
+  npcText: Which of the following is equal to 0.4?
+  npcPortrait: {fileID: 9028319700050022636, guid: 0ac9e7d1c7d63ff4d870644ed8eeb206, type: 3}
+  voiceClip: {fileID: 0}
+  videoClip: {fileID: 0}
+  loopVideo: 0
+  playerResponses:
+  - responseText: 1/2
+    nextNode: {fileID: 11400000, guid: 96a6698487329ea40af23efafa38441c, type: 2}
+    conditionKey: 
+    setFlagKey: Wrong2D3
+    setFlagValue: 1
+  - responseText: 2/5
+    nextNode: {fileID: 11400000, guid: 2fe247f98c326644da7131e6bec7e168, type: 2}
+    conditionKey: 
+    setFlagKey: 
+    setFlagValue: 0
+  - responseText: 1/4
+    nextNode: {fileID: 11400000, guid: 96a6698487329ea40af23efafa38441c, type: 2}
+    conditionKey: 
+    setFlagKey: Wrong2D3
+    setFlagValue: 1
+  - responseText: 3/5
+    nextNode: {fileID: 11400000, guid: 96a6698487329ea40af23efafa38441c, type: 2}
+    conditionKey: 
+    setFlagKey: Wrong2D3
+    setFlagValue: 1
+  onCompleteFlagKey: 
+  onCompleteFlagValue: 1
+  startsQuest: 0
+  questID: 
+  questTitle: 
+  questDescription: 
+  questObjectives: []
+  rewardXP: 0
+  rewardSpell: {fileID: 0}
+  useSpellSelectionUI: 0
+  onQuestCompleteFlagKey: 
+  onQuestCompleteFlagValue: 1
+  isEndNode: 0
+  autoContinue: 0
+  autoContinueDelay: 2

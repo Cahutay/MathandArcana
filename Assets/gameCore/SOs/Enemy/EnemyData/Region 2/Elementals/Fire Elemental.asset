@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a18a05f20cd194cbb86f6ca1981a39, type: 3}
+  m_Name: Fire Elemental
+  m_EditorClassIdentifier: 
+  enemyName: Fire Elemental
+  enemyPrefab: {fileID: 7325275424313313553, guid: 9ecf193ec17a8e94b8973c8cc656d117, type: 3}
+  Mhealth: 20
+  damage: 3
+  footprint:
+    width: 1
+    height: 1
+  attackRange: 1
+  behavior: {fileID: 11400000, guid: c3ed0798fd105854cbf85bd34318be1a, type: 2}
+  Xpdrop: 20
+  attackAbility: {fileID: 11400000, guid: 578aabffae163384596bdbb18d1ec6f6, type: 2}

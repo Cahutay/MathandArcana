@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61726992addd878428c1fc7a9d91b3c1, type: 3}
+  m_Name: ManaGWTile
+  m_EditorClassIdentifier: 
+  abilityName: Water Spout
+  description: 
+  cooldownTurns: 3
+  range: 5
+  healthThreshold: 0
+  dangerThreshold: 0
+  requiresLineOfSight: 1
+  canUseWhileStunned: 0
+  attempt: 1
+  turns: 2
+  pattern: 0
+  targetingMode: 0
+  randomSearchRadius: 5
+  dealsDamage: 1
+  damage: 1
+  canAffectEnemies: 0
+  healsEnemies: 0
+  healAmount: 5
+  attackEffectPrefab: {fileID: 1765918057654120039, guid: fbc0e4dd21151984bb97b8817ad00699, type: 3}
+  attackEffectDuration: 1
+  spawnDelay: 0.4
+  applyKnockback: 1
+  knockbackDistance: 2
+  summonWall: 0
+  wallPrefab: {fileID: 0}
+  wallDuration: 3
+  summonEnemy: 0
+  enemyToSummon: {fileID: 0}
+  maxSummonCount: 3
+  onlySpawnOnEmptyTiles: 1
+  aoeRadius: 1
+  lineLength: 5

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffa2be2edb855f54ab3dd9dc8ad39594, type: 3}
+  m_Name: CrystalCavesToTown
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: 8b6c44c3ab7f59f41bc1d2a9792ff3e5, type: 2}
+  - {fileID: 11400000, guid: 40b0bbabfafb6894b9921db11026e78e, type: 2}
+  - {fileID: 11400000, guid: d4d1b2f185c9e0c4e9a7dcd720832898, type: 2}
+  - {fileID: 11400000, guid: 7e789b71a0775f2409b825e47a7bc218, type: 2}
+  - {fileID: 11400000, guid: a8f8299ec3fe4cc4cb21e1f23adc296a, type: 2}
+  - {fileID: 11400000, guid: ba5a31cda3ce13f408eabcb1fa12e319, type: 2}
+  - {fileID: 11400000, guid: c95b2449c250de44cba23cf49f417ad3, type: 2}
+  - {fileID: 11400000, guid: a3d69de47749e924cac518f0dee82c07, type: 2}
+  - {fileID: 11400000, guid: 3fa2ec95abf5cb14a97c0e3cc7fe36c1, type: 2}
+  isWalkable: 1
+  isNPC: 0
+  npcID: 
+  isPortal: 1
+  drPortal: 0
+  isBossPortal: 0
+  bossToSpawn: {fileID: 0}
+  destinationScene: CrystalCavesMiningTown
+  destinationSpawnPoint: {x: 17, y: -23, z: 0}
+  stepSounds: []
+  usePitchVariation: 0
+  pitchVariationAmount: 0.1

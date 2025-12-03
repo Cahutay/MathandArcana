@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56e4fd45da3359641aaab0a7a9aa4bd7, type: 3}
+  m_Name: VagrantStart2
+  m_EditorClassIdentifier: 
+  npcText: Well even so you need to find and talk to the bandit lord in order to
+    have passage, as currently he is the only one that knows the volcano's entrance.
+  npcPortrait: {fileID: 1466054810870502130, guid: 1f54a69605b243e4790af2774fb8d29c, type: 3}
+  voiceClip: {fileID: 0}
+  videoClip: {fileID: 0}
+  loopVideo: 0
+  playerResponses:
+  - responseText: Then where can i find him?
+    nextNode: {fileID: 11400000, guid: 075396d691f87974eb8e9a505ebf79c4, type: 2}
+    conditionKey: 
+    setFlagKey: QuestFindBanditlord
+    setFlagValue: 1
+  onCompleteFlagKey: 
+  onCompleteFlagValue: 1
+  startsQuest: 0
+  questID: 
+  questTitle: 
+  questDescription: 
+  questObjectives: []
+  rewardXP: 0
+  rewardSpell: {fileID: 0}
+  useSpellSelectionUI: 0
+  onQuestCompleteFlagKey: 
+  onQuestCompleteFlagValue: 1
+  isEndNode: 0
+  autoContinue: 0
+  autoContinueDelay: 2

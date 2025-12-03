@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffa2be2edb855f54ab3dd9dc8ad39594, type: 3}
+  m_Name: ToForestDebug
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: fd5e5b42bc437604aa202ffe5149e707, type: 2}
+  - {fileID: 11400000, guid: 52e340ca43237d748be43b82935992a2, type: 2}
+  - {fileID: 11400000, guid: c71a0b0ad2c3edb43b0dbf5b137f5bb5, type: 2}
+  - {fileID: 11400000, guid: b981d00e3562cc745b33b550f9eb39c6, type: 2}
+  - {fileID: 11400000, guid: dd91e788f2dcc6a4e8f44909dce8ce48, type: 2}
+  - {fileID: 11400000, guid: 32b368a6eff529c438500da7e442efa4, type: 2}
+  - {fileID: 11400000, guid: 3516c4805bd3fb64b96a6ef7bfd923fe, type: 2}
+  - {fileID: 11400000, guid: b741b98b932ad254e8f8ae1714e4d464, type: 2}
+  - {fileID: 11400000, guid: 2bd77f86dc7a6b543a7c09b2cc3ab3c8, type: 2}
+  isWalkable: 1
+  isNPC: 0
+  npcID: 
+  isPortal: 1
+  drPortal: 0
+  isBossPortal: 0
+  bossToSpawn: {fileID: 0}
+  destinationScene: TempleForest1
+  destinationSpawnPoint: {x: 18, y: 2, z: 0}
+  stepSounds: []
+  usePitchVariation: 0
+  pitchVariationAmount: 0.1

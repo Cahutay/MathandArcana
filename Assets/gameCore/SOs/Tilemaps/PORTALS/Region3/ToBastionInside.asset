@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffa2be2edb855f54ab3dd9dc8ad39594, type: 3}
+  m_Name: ToBastionInside
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: 961f3d43ebdfc8f47b1b2cdea23e03ef, type: 2}
+  - {fileID: 11400000, guid: 26cf0dd227ecc1b4b921b2054b6937c5, type: 2}
+  - {fileID: 11400000, guid: 03a74bfc44f192b47aefb028d69a6a82, type: 2}
+  - {fileID: 11400000, guid: 5f80bc26e63aa1647a964c0b4331899f, type: 2}
+  - {fileID: 11400000, guid: d15f070719bcac84fa82f9e49acfb73d, type: 2}
+  - {fileID: 11400000, guid: 6320d8eda0894ad42928f919a7a3625d, type: 2}
+  - {fileID: 11400000, guid: 636c2f2fa9069204398efd705d33a354, type: 2}
+  - {fileID: 11400000, guid: 32acb991bbdf96e49bf969a77da477e8, type: 2}
+  - {fileID: 11400000, guid: 4d9f2280c7057794c9b463116f4f7a28, type: 2}
+  isWalkable: 1
+  isNPC: 0
+  npcID: 
+  isPortal: 1
+  drPortal: 0
+  isBossPortal: 0
+  bossToSpawn: {fileID: 0}
+  destinationScene: BastionDoor
+  destinationSpawnPoint: {x: 21, y: -6, z: 0}
+  requiredFlagKey: Doorpassage1
+  requiredFlagValue: 1
+  altDestinationScene: BastionInside
+  altDestinationSpawnPoint: {x: 21, y: -23, z: 0}
+  stepSounds: []
+  usePitchVariation: 0
+  pitchVariationAmount: 0.1

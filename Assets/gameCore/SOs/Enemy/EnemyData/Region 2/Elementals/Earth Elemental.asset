@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a18a05f20cd194cbb86f6ca1981a39, type: 3}
+  m_Name: Earth Elemental
+  m_EditorClassIdentifier: 
+  enemyName: Earth Elemental
+  enemyPrefab: {fileID: 8969203699713384983, guid: 7523d74889350e04284ca06ce56c0a30, type: 3}
+  Mhealth: 30
+  damage: 5
+  footprint:
+    width: 1
+    height: 1
+  attackRange: 1
+  behavior: {fileID: 11400000, guid: c3ed0798fd105854cbf85bd34318be1a, type: 2}
+  Xpdrop: 50
+  attackAbility: {fileID: 11400000, guid: 8907f2ce93e03b24d9cb50597ab93259, type: 2}
+  enemyElement: 3
+  isNeutralElement: 0

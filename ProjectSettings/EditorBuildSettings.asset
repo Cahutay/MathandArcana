@@ -1,0 +1,226 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 6bbefb1852918b749a11ed237c47a3e7
+  - enabled: 1
+    path: Assets/Scenes/LoadingScreen.unity
+    guid: eed5e70f7954b59438f6e137e6e80d97
+  - enabled: 1
+    path: Assets/Scenes/Region1/Tutorial.unity
+    guid: cf3c9fd02f142ca4faf16296be0c454e
+  - enabled: 1
+    path: Assets/Scenes/TutorialCont.unity
+    guid: 73392a70bd59670478919af5813aa0de
+  - enabled: 1
+    path: Assets/Scenes/Region1/Game.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Region1/Temple.unity
+    guid: 91af0e64426471542b1c8f165ab265c8
+  - enabled: 1
+    path: Assets/Scenes/Region1/Forest.unity
+    guid: 2b3db68fe2baef6488b77ba28ee815eb
+  - enabled: 1
+    path: Assets/Scenes/Region1/TempleForest1.unity
+    guid: abb7359e22f29b04bb448f0f221ca1bb
+  - enabled: 1
+    path: Assets/Scenes/Region1/House.unity
+    guid: 5d811d760c965ee4aa579e11bd0d0f59
+  - enabled: 1
+    path: Assets/Scenes/Region1/Basement.unity
+    guid: 9681359a1f5f1174eadcb33c1c2e6c8f
+  - enabled: 1
+    path: Assets/Scenes/prac.unity
+    guid: eb8f81759afbacc4ca18fab992d785b3
+  - enabled: 1
+    path: Assets/Scenes/BDstagetroll.unity
+    guid: 3fd0dbe0d823ff54996894201efec309
+  - enabled: 1
+    path: Assets/Scenes/Region1/World1BossStage.unity
+    guid: c0dc1f116df69014b914d4f5711b9463
+  - enabled: 1
+    path: Assets/Scenes/Region1/Passage.unity
+    guid: 317d96e025442ea459c9aa4deb7d9927
+  - enabled: 1
+    path: Assets/Scenes/Region2/CrystalCaves.unity
+    guid: f1ce924a141de40488f0ba88beea880d
+  - enabled: 1
+    path: Assets/Scenes/Region2/CrystalCavesMiningTown.unity
+    guid: c0e30ca872be3e84d82ce337b780d9c0
+  - enabled: 1
+    path: Assets/Scenes/Region2/MHouse1.unity
+    guid: b9299a60f9c07504dbf4ea459b60b12e
+  - enabled: 1
+    path: Assets/Scenes/Region2/MHouse2.unity
+    guid: fe71ebc88059d2344a1df11e37e4f59c
+  - enabled: 1
+    path: Assets/Scenes/Region2/CrystalCavesMiningtown2.unity
+    guid: 1d74d3ace083af34aac29165f36ba4ec
+  - enabled: 1
+    path: Assets/Scenes/Region2/Mine.unity
+    guid: 1b1c3810b3b4f81489afd44726fca227
+  - enabled: 1
+    path: Assets/Scenes/Region2/MineEntrance.unity
+    guid: f275c8c0d43a8a941b6a77bd6b7ca956
+  - enabled: 1
+    path: Assets/Scenes/Region2/MineEntrance2.unity
+    guid: e295035eb2dbd5e4e9c2c5fe551a0dc5
+  - enabled: 1
+    path: Assets/Scenes/Region2/MineLeft.unity
+    guid: 7ca46b9dd2450734f9725553a41fa62e
+  - enabled: 1
+    path: Assets/Scenes/Region2/MineRight.unity
+    guid: 5c2fb95fd4a28ff42abe6291f3da95d5
+  - enabled: 1
+    path: Assets/Scenes/Region2/MineUP.unity
+    guid: 862f04abe1ee27a4793b110d4ac1dc0c
+  - enabled: 1
+    path: Assets/Scenes/Region2/BDstageGolem.unity
+    guid: e494839683a4e694cadba4a57bd3c127
+  - enabled: 1
+    path: Assets/Scenes/Region2/Region2BossRoom.unity
+    guid: 7107695d74b5b094a8641e2889b57293
+  - enabled: 1
+    path: Assets/Scenes/Region2/MHouseEmpty.unity
+    guid: 9db4325938130db4c9c9ac3b2c95c1c5
+  - enabled: 1
+    path: Assets/Scenes/Region2/MineRightThagoras.unity
+    guid: 27c0cca505f8c1c4a9aa571a2db89130
+  - enabled: 1
+    path: Assets/Scenes/Region2/MineLeftSpirit.unity
+    guid: b73220ae458920c4d86f57a0b9a630c3
+  - enabled: 1
+    path: Assets/Scenes/Region2/MineUpThagoras.unity
+    guid: 128779e7c10a5914ab4cfebb2286ca19
+  - enabled: 1
+    path: Assets/Scenes/Region3/BastionDoor.unity
+    guid: 93665cace53e3804a821068a511cb7c6
+  - enabled: 1
+    path: Assets/Scenes/Region3/BastionInside.unity
+    guid: 56dbf3402b75fa040a80d3d531b7a267
+  - enabled: 1
+    path: Assets/Scenes/Region3/Bastioninside2.unity
+    guid: 6b85263807cf16f4292558c0518a5ed0
+  - enabled: 1
+    path: Assets/Scenes/Region3/BastionInside2Left.unity
+    guid: c7a0895ceea90d24d9d6bc8f5c68c111
+  - enabled: 1
+    path: Assets/Scenes/Region3/BastionInside3.unity
+    guid: 60e689e4303869f4181b5f38e75a721e
+  - enabled: 1
+    path: Assets/Scenes/Region3/Chamber.unity
+    guid: 4922e7c3928db8747b88a7dc2eebf46a
+  - enabled: 1
+    path: Assets/Scenes/Region3/HiddenBase.unity
+    guid: 62403d64a84773e44b109595626098c5
+  - enabled: 1
+    path: Assets/Scenes/Region3/House1.unity
+    guid: 827b92e1d44826a47b3e75cc9615bef3
+  - enabled: 1
+    path: Assets/Scenes/Region3/House2.unity
+    guid: 92759fba945afb7419b688463a30f3eb
+  - enabled: 1
+    path: Assets/Scenes/Region3/House3.unity
+    guid: 1717c344f1fc99e4ba7101db9fb3b19e
+  - enabled: 1
+    path: Assets/Scenes/Region3/House4.unity
+    guid: ca941fcf71001b44ca01c9ee0bb315cb
+  - enabled: 1
+    path: Assets/Scenes/Region3/HouseBoss.unity
+    guid: 7018b0a8fd1a42a43a865ad7c455bd40
+  - enabled: 1
+    path: Assets/Scenes/Region3/House5.unity
+    guid: f2cfcc6c4e0f52346868430497029ef2
+  - enabled: 1
+    path: Assets/Scenes/Region3/Outpost.unity
+    guid: 1f4bd3e499b7c9a4e880c4dace14bd13
+  - enabled: 1
+    path: Assets/Scenes/Region3/Outpost2.unity
+    guid: d34ec0536e9e96e4699657e0de1227d8
+  - enabled: 1
+    path: Assets/Scenes/Region3/OutpostPassage.unity
+    guid: 6470e968f5bcbf7448c6386f377bac50
+  - enabled: 1
+    path: Assets/Scenes/Region3/Valley.unity
+    guid: 53c13deca15e39541899277b0633a67d
+  - enabled: 1
+    path: Assets/Scenes/Region3/Valley2.unity
+    guid: 00838039206ade04ab1fdb0c90e31b5c
+  - enabled: 1
+    path: Assets/Scenes/Region3/ValleyLeft.unity
+    guid: f237c3f2adcf37e488bced4803f5e6fc
+  - enabled: 1
+    path: Assets/Scenes/Region3/ValleyRightUP.unity
+    guid: c3ce7e83d54bbfe4ab13f509074e7b99
+  - enabled: 1
+    path: Assets/Scenes/Region3/ValleyRight.unity
+    guid: 47ccbbf37ae97eb4eb9a21a545065310
+  - enabled: 1
+    path: Assets/Scenes/Region3/Valley2Empty.unity
+    guid: 46f8afe13cd5baa48a23aa03179fad1f
+  - enabled: 1
+    path: Assets/Scenes/Region3/OutpostPassageToBoss.unity
+    guid: 95e74795549423546b56e5fb2ad2fd24
+  - enabled: 1
+    path: Assets/Scenes/Region3/BDstageBandit.unity
+    guid: 89cc44c4514fd5047bd4b1589b05aa5c
+  - enabled: 1
+    path: Assets/Scenes/Region3/World3BossStage.unity
+    guid: 6808952cd9a2670468f405c7e5d7e94f
+  - enabled: 1
+    path: Assets/Scenes/Region4/BDstageDragon.unity
+    guid: b066342fe2a846a47a2a2c243b1b4c25
+  - enabled: 1
+    path: Assets/Scenes/Region4/DesertHouse1.unity
+    guid: e33598e4a07732d43b2a778fbfaf23fb
+  - enabled: 1
+    path: Assets/Scenes/Region4/DesertHouse2.unity
+    guid: f63d2e0d9bb11cc41babea9ac21405f4
+  - enabled: 1
+    path: Assets/Scenes/Region4/DesertHouse3.unity
+    guid: 8cd1bde15050a3b46a1563eb9c2266d0
+  - enabled: 1
+    path: Assets/Scenes/Region4/Dungeon.unity
+    guid: fbe26af078597614795740076b9025a5
+  - enabled: 1
+    path: Assets/Scenes/Region4/Dungeon 1.unity
+    guid: 8994039a1f230a347831adaa1ba0651a
+  - enabled: 1
+    path: Assets/Scenes/Region4/Dungeon 2.unity
+    guid: 583467bed90070d49bdc1eb8c8a27cd2
+  - enabled: 1
+    path: Assets/Scenes/Region4/Dungeon 3.unity
+    guid: 380da75e3dd85ff46ba03143f31967e3
+  - enabled: 1
+    path: Assets/Scenes/Region4/Dungeon 4.unity
+    guid: 89bd7935fd7c8924ca8f2c2ac27d0148
+  - enabled: 0
+    path: Assets/Scenes/Region4/Dungeon 5.unity
+    guid: 015a96d1a5d16e34f8b729f059cf1122
+  - enabled: 0
+    path: Assets/Scenes/Region4/Dungeon 6.unity
+    guid: 3ac99cc7aa4323e43b073ff4c5e772e5
+  - enabled: 1
+    path: Assets/Scenes/Region4/Volcano.unity
+    guid: ec5a6de241984d943988196dfc82094b
+  - enabled: 1
+    path: Assets/Scenes/Region4/Volcano2.unity
+    guid: b0b0b548db03a6d4c87ea43b442e061e
+  - enabled: 1
+    path: Assets/Scenes/Region4/Volcano3.unity
+    guid: 43251052f70d53548a68ee0714d29049
+  - enabled: 1
+    path: Assets/Scenes/Region4/Volcano4.unity
+    guid: 346acb5f6ac16974ea98687769aaa408
+  - enabled: 1
+    path: Assets/Scenes/Region4/World4Bossroom.unity
+    guid: 55c1027df5dcd304c83f60d893adba47
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

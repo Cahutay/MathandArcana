@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a18a05f20cd194cbb86f6ca1981a39, type: 3}
+  m_Name: Lava Elemental
+  m_EditorClassIdentifier: 
+  enemyName: Lava Elemental
+  enemyPrefab: {fileID: 905990441303406521, guid: 12644e49e167fa54b9f44b993358494d, type: 3}
+  Mhealth: 150
+  damage: 17
+  footprint:
+    width: 1
+    height: 1
+  attackRange: 1
+  behavior: {fileID: 11400000, guid: 1172cfbbba749f34cbccd8deec99b118, type: 2}
+  Xpdrop: 0
+  attackAbility: {fileID: 0}

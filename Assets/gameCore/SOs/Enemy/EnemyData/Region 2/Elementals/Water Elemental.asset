@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a18a05f20cd194cbb86f6ca1981a39, type: 3}
+  m_Name: Water Elemental
+  m_EditorClassIdentifier: 
+  enemyName: Water Elemental
+  enemyPrefab: {fileID: 7774932489016198294, guid: 0721760819258df4fb7a90da30b441db, type: 3}
+  Mhealth: 20
+  damage: 4
+  footprint:
+    width: 1
+    height: 1
+  attackRange: 1
+  behavior: {fileID: 11400000, guid: c3ed0798fd105854cbf85bd34318be1a, type: 2}
+  Xpdrop: 20
+  attackAbility: {fileID: 11400000, guid: 234eacc33ebcb624db2e751721fd5d16, type: 2}
+  enemyElement: 4
+  isNeutralElement: 0

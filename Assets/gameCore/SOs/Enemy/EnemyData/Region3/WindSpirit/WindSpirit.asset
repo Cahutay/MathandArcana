@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a18a05f20cd194cbb86f6ca1981a39, type: 3}
+  m_Name: WindSpirit
+  m_EditorClassIdentifier: 
+  enemyName: Wind Spirit
+  enemyPrefab: {fileID: 7564740087755464032, guid: 34c69ad0f52827349bad3363556a82d1, type: 3}
+  Mhealth: 10
+  damage: 20
+  footprint:
+    width: 1
+    height: 1
+  attackRange: 1
+  behavior: {fileID: 11400000, guid: 337e8094433c6014b82e43cf4d776309, type: 2}
+  Xpdrop: 100
+  attackAbility: {fileID: 11400000, guid: c9edcf829e7810a48b3958add312d8e3, type: 2}
+  enemyElement: 2
+  isNeutralElement: 0

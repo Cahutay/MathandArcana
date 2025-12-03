@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffa2be2edb855f54ab3dd9dc8ad39594, type: 3}
+  m_Name: BossStagetoMineRight
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: 6e2bde69cac1086449972f914967235d, type: 2}
+  - {fileID: 11400000, guid: 0b155227a54ea4f478e0911ad09dc134, type: 2}
+  - {fileID: 11400000, guid: 247f55530f00da44ca2e51522361a0a6, type: 2}
+  - {fileID: 11400000, guid: 56b3af11d6efce649be6886f50b94bfc, type: 2}
+  - {fileID: 11400000, guid: 00c95d30c8ae090428fa1236431aafb5, type: 2}
+  - {fileID: 11400000, guid: ec78ac2b8458b4c4d96a78b0e0523fbd, type: 2}
+  - {fileID: 11400000, guid: 50c0ea1663a698b41a7818518e908f46, type: 2}
+  - {fileID: 11400000, guid: 8d536a6b670e78940962e687e25f61d8, type: 2}
+  - {fileID: 11400000, guid: b977096ff2166254fa849a45fef16ac7, type: 2}
+  isWalkable: 1
+  isNPC: 0
+  npcID: 
+  isPortal: 1
+  drPortal: 0
+  isBossPortal: 0
+  bossToSpawn: {fileID: 0}
+  destinationScene: MineRightThagoras
+  destinationSpawnPoint: {x: 16, y: -5, z: 0}
+  requiredFlagKey: 
+  requiredFlagValue: 1
+  altDestinationScene: 
+  altDestinationSpawnPoint: {x: 0, y: 0, z: 0}
+  stepSounds: []
+  usePitchVariation: 0
+  pitchVariationAmount: 0.1

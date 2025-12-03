@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffa2be2edb855f54ab3dd9dc8ad39594, type: 3}
+  m_Name: Valley
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: 4515412e746c7cf468714ff6a9b0a4fa, type: 2}
+  - {fileID: 11400000, guid: e9d1bbd39152a594a9058c155e5fd48e, type: 2}
+  - {fileID: 11400000, guid: 3a7b402897f722449b59c386b67bc0a8, type: 2}
+  - {fileID: 11400000, guid: c1b1ca8a1b4eb354494e9c6f3adff914, type: 2}
+  - {fileID: 11400000, guid: f2a0752b728b4ff428dcc1cd8d49fd81, type: 2}
+  - {fileID: 11400000, guid: 911fe33b27947004bba92066b01b5b45, type: 2}
+  - {fileID: 11400000, guid: 5e743df9c281d2841bc0786c17239255, type: 2}
+  - {fileID: 11400000, guid: e14fb7cd3b5549b4391c3d45ff798677, type: 2}
+  - {fileID: 11400000, guid: 1053ae380eaafad489e01a4778377614, type: 2}
+  - {fileID: 11400000, guid: e725244ba8975c34d8153ba21b3fe0d7, type: 2}
+  - {fileID: 11400000, guid: 22bcd5f75c5af814db550f0cffeb324c, type: 2}
+  - {fileID: 11400000, guid: 914ac19b586ddbd4286fa366ef6245b5, type: 2}
+  - {fileID: 11400000, guid: 64f072c3f8c85c94ca8af8b7d0630ce3, type: 2}
+  - {fileID: 11400000, guid: 82b6b3f9936121c4d928cb29c2c5dc8e, type: 2}
+  - {fileID: 11400000, guid: 79d3cc4a2b27e7446b4391ef884bcb07, type: 2}
+  - {fileID: 11400000, guid: 1f5fe3c826b3d944e83cbfdef739a1f8, type: 2}
+  - {fileID: 11400000, guid: c0847cc13384ce9468301d49663eee11, type: 2}
+  - {fileID: 11400000, guid: cf4555b37d2143945be047ec186d6f20, type: 2}
+  - {fileID: 11400000, guid: d63cfdc4441b3aa48aecdcc81ec8816e, type: 2}
+  - {fileID: 11400000, guid: d1edeea1b83bcdf409bcdd52135a319a, type: 2}
+  - {fileID: 11400000, guid: ed5532ea38ea1a6428100d1386543001, type: 2}
+  - {fileID: 11400000, guid: 55c08ff2913ac874d994aeb51bfd2dd6, type: 2}
+  - {fileID: 11400000, guid: 70faacf202e057340b2f8d0585c68752, type: 2}
+  - {fileID: 11400000, guid: 8232a691370b9e34d8e64f5906a0bc9a, type: 2}
+  - {fileID: 11400000, guid: aa0759a7620c38c4b992aedea7fee446, type: 2}
+  - {fileID: 11400000, guid: 8245d8a8d36bbfa479842977175dcbeb, type: 2}
+  - {fileID: 11400000, guid: a68d39dcd61c17c47886eb53f9576530, type: 2}
+  - {fileID: 11400000, guid: 6323c25ab30e89f49802c4acbaa3166b, type: 2}
+  - {fileID: 11400000, guid: 46cf05c26f99030478fddc54be852775, type: 2}
+  - {fileID: 11400000, guid: fa45636bda3b91845a16d50c2f78763f, type: 2}
+  - {fileID: 11400000, guid: 36201b4a71ad6b442b1dc815e5944613, type: 2}
+  - {fileID: 11400000, guid: 85bba0b1ccc6691449b89aa094698d81, type: 2}
+  - {fileID: 11400000, guid: 33ecbdc8cb37aaf44b0b2e11819d2423, type: 2}
+  - {fileID: 11400000, guid: e787fce5458c86f44ae0293d0b102d97, type: 2}
+  - {fileID: 11400000, guid: 10fa07b3ba76fe34785b1b0eb9df69f1, type: 2}
+  - {fileID: 11400000, guid: 4d028d29f1c5fd84b89c69d7e256eff9, type: 2}
+  - {fileID: 11400000, guid: e273459e81e523a4494640689aeb2032, type: 2}
+  - {fileID: 11400000, guid: 9a4a42656923da643b8eaa84035701e5, type: 2}
+  - {fileID: 11400000, guid: a059553d7a2870844a191672799c0445, type: 2}
+  - {fileID: 11400000, guid: 2227f18ac558d224cb3de2637ffc7f37, type: 2}
+  - {fileID: 11400000, guid: 2b5335b33b05042459927231855d7d8f, type: 2}
+  - {fileID: 11400000, guid: 27576a93087461745976c03211a03c66, type: 2}
+  - {fileID: 11400000, guid: 681c3804b5685b7418675542152f455c, type: 2}
+  - {fileID: 11400000, guid: 270fb01acf1bded47900d5a5396cc58c, type: 2}
+  - {fileID: 11400000, guid: abe70df892e8fa64cb7a945220fca754, type: 2}
+  - {fileID: 11400000, guid: 8ac3b9a10f5d2ce4e8ca33c939b24bac, type: 2}
+  - {fileID: 11400000, guid: a7a9bb99b4199c147bb8160aa7f908fb, type: 2}
+  - {fileID: 11400000, guid: f7e5c3b14b6f3044f91e797373263dce, type: 2}
+  - {fileID: 11400000, guid: 292d1e9ef641b854c989cb8028fc626b, type: 2}
+  - {fileID: 11400000, guid: d255e9bf781faca4c97d883942106879, type: 2}
+  - {fileID: 11400000, guid: 92912ec73a865f54699e505081b76d47, type: 2}
+  - {fileID: 11400000, guid: 632568f74cffe924aa8dc3ba3b2507bd, type: 2}
+  - {fileID: 11400000, guid: 5ada63ee5e0012e40915b4b3b8098efb, type: 2}
+  - {fileID: 11400000, guid: 4d5dfece07363e04bba54bbd5badc035, type: 2}
+  isWalkable: 1
+  isNPC: 0
+  npcID: 
+  isPortal: 0
+  drPortal: 0
+  isBossPortal: 0
+  bossToSpawn: {fileID: 0}
+  destinationScene: 
+  destinationSpawnPoint: {x: 0, y: 0, z: 0}
+  requiredFlagKey: 
+  requiredFlagValue: 1
+  altDestinationScene: 
+  altDestinationSpawnPoint: {x: 0, y: 0, z: 0}
+  stepSounds: []
+  usePitchVariation: 0
+  pitchVariationAmount: 0.1

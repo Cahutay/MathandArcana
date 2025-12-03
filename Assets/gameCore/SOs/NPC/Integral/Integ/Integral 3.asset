@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56e4fd45da3359641aaab0a7a9aa4bd7, type: 3}
+  m_Name: Integral 3
+  m_EditorClassIdentifier: 
+  npcText: there that should work now we shall go, i will meet you underground.
+  npcPortrait: {fileID: -7896866065208103479, guid: e4f114d3e9154f2418357185e1f6393d, type: 3}
+  voiceClip: {fileID: 0}
+  videoClip: {fileID: 0}
+  loopVideo: 0
+  playerResponses: []
+  onCompleteFlagKey: DoorUnlocked
+  onCompleteFlagValue: 1
+  startsQuest: 0
+  questID: 
+  questTitle: 
+  questDescription: 
+  questObjectives: []
+  rewardXP: 0
+  rewardSpell: {fileID: 0}
+  useSpellSelectionUI: 0
+  onQuestCompleteFlagKey: 
+  onQuestCompleteFlagValue: 1
+  isEndNode: 1
+  autoContinue: 0
+  autoContinueDelay: 2

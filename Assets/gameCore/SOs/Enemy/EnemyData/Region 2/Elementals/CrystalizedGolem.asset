@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a18a05f20cd194cbb86f6ca1981a39, type: 3}
+  m_Name: CrystalizedGolem
+  m_EditorClassIdentifier: 
+  enemyName: Crystalized Golem
+  enemyPrefab: {fileID: 5061659303166957816, guid: 404bbbe6a378b4d4c86d00fa99fcec74, type: 3}
+  Mhealth: 40
+  damage: 10
+  footprint:
+    width: 1
+    height: 1
+  attackRange: 1
+  behavior: {fileID: 11400000, guid: 13cc7378c989bf844bfd66ca29d4825b, type: 2}
+  Xpdrop: 50
+  attackAbility: {fileID: 11400000, guid: 880cdc8e49632974cb3a0e5b04727925, type: 2}
+  enemyElement: 0
+  isNeutralElement: 1

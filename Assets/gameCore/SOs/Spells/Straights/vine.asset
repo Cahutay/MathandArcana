@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb3bc327bfc40b64698d87a18f03d4b2, type: 3}
+  m_Name: vine
+  m_EditorClassIdentifier: 
+  spellName: Vine
+  description: 
+  spelltype: {fileID: 6677695112860306145, guid: 6c766c6f2c71e4c44812c2b08183e3d2, type: 3}
+  icon: {fileID: -6484216881582368175, guid: 3f7cf0c70c41a8e48a8660071edb2ef1, type: 3}
+  damage: 10
+  manaCost: 8
+  cooldown: 1
+  element: 5
+  elementicon: {fileID: 3959099568520469595, guid: 168c606bbe7e0034cabbea4f8775a376, type: 3}
+  spellType: 0
+  spelltier: 1
+  projectilePrefab: {fileID: 4981505535680542529, guid: 9fe7c4f4b552abe448fc5b8c5598a7c4, type: 3}
+  muzzleFirePrefab: {fileID: 6110600735588332927, guid: 4fa5174217fa92b439795cac7e8e4e53, type: 3}
+  impactVFXPrefab: {fileID: 0}
+  animationTriggerName: Casted
+  behavior: {fileID: 11400000, guid: 891d2ee9e94d8914ca774f954c696fbe, type: 2}
+  secondaryBehavior: []
+  castTime: 0.3
+  straightRange: 8
+  tileCastedReach: 0
+  tileCastTargetempty: 1
+  AoELength: 0

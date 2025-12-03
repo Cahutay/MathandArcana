@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56e4fd45da3359641aaab0a7a9aa4bd7, type: 3}
+  m_Name: DoorQ3 2
+  m_EditorClassIdentifier: 
+  npcText: What is the first step in the order of operations
+  npcPortrait: {fileID: 1044722893434117460, guid: 5f203bd135050bc479a560b960e0d25c, type: 3}
+  voiceClip: {fileID: 0}
+  videoClip: {fileID: 0}
+  loopVideo: 0
+  playerResponses:
+  - responseText: Multiplication
+    nextNode: {fileID: 11400000, guid: 96a6698487329ea40af23efafa38441c, type: 2}
+    conditionKey: 
+    setFlagKey: Wrong3
+    setFlagValue: 1
+  - responseText: Parentheses
+    nextNode: {fileID: 11400000, guid: e6bf1cb24e808e54d814373a4179ce56, type: 2}
+    conditionKey: 
+    setFlagKey: 
+    setFlagValue: 0
+  - responseText: Subtraction
+    nextNode: {fileID: 11400000, guid: 96a6698487329ea40af23efafa38441c, type: 2}
+    conditionKey: 
+    setFlagKey: Wrong3
+    setFlagValue: 1
+  - responseText: Addition
+    nextNode: {fileID: 11400000, guid: 96a6698487329ea40af23efafa38441c, type: 2}
+    conditionKey: 
+    setFlagKey: Wrong3
+    setFlagValue: 1
+  onCompleteFlagKey: 
+  onCompleteFlagValue: 1
+  startsQuest: 0
+  questID: 
+  questTitle: 
+  questDescription: 
+  questObjectives: []
+  rewardXP: 0
+  rewardSpell: {fileID: 0}
+  useSpellSelectionUI: 0
+  onQuestCompleteFlagKey: 
+  onQuestCompleteFlagValue: 1
+  isEndNode: 0
+  autoContinue: 0
+  autoContinueDelay: 2

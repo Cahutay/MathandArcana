@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56e4fd45da3359641aaab0a7a9aa4bd7, type: 3}
+  m_Name: First
+  m_EditorClassIdentifier: 
+  npcText: You cannot pass before you finish my trial.
+  npcPortrait: {fileID: -6494413413685465025, guid: 757b18cac6b118d428f11350267c81b0, type: 3}
+  voiceClip: {fileID: 0}
+  videoClip: {fileID: 0}
+  loopVideo: 0
+  playerResponses:
+  - responseText: What is it.
+    nextNode: {fileID: 11400000, guid: 28983e1eecbd5084a90c51c0d1757f42, type: 2}
+    conditionKey: 
+    setFlagKey: 
+    setFlagValue: 0
+  onCompleteFlagKey: Response1
+  onCompleteFlagValue: 1
+  startsQuest: 1
+  questID: FirstTrial
+  questTitle: Finish the Trial
+  questDescription: Finish the Trial
+  questObjectives:
+  - targetName: 
+    targetKeyword: Smoke
+    requiredCount: 10
+    currentCount: 0
+  rewardXP: 0
+  rewardSpell: {fileID: 0}
+  useSpellSelectionUI: 0
+  onQuestCompleteFlagKey: FirstGuardianTurnin
+  onQuestCompleteFlagValue: 1
+  isEndNode: 0
+  autoContinue: 0
+  autoContinueDelay: 2

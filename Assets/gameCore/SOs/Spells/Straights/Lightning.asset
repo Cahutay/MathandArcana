@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb3bc327bfc40b64698d87a18f03d4b2, type: 3}
+  m_Name: Lightning
+  m_EditorClassIdentifier: 
+  spellName: Lightning
+  description: 
+  spelltype: {fileID: -93711352128220829, guid: 1f4c90d60ed80874c8fbd76d185d71eb, type: 3}
+  icon: {fileID: -1832898657140191054, guid: 3f7cf0c70c41a8e48a8660071edb2ef1, type: 3}
+  damage: 10
+  manaCost: 17
+  cooldown: 1
+  element: 6
+  elementicon: {fileID: -3708800520465782866, guid: fb19650fb7f77ff4d861b6311eafeadb, type: 3}
+  spellType: 0
+  spelltier: 1
+  projectilePrefab: {fileID: 8327604446195334906, guid: 6b856fcf9f064434e80e1de0d6144cd2, type: 3}
+  muzzleFirePrefab: {fileID: 8589606006790622916, guid: fbfa066c1742c9c49be00b25c73b79d0, type: 3}
+  impactVFXPrefab: {fileID: 4617041534309693963, guid: 7f255541fd5884b408c4a4bd13cdb121, type: 3}
+  animationTriggerName: casted
+  behavior: {fileID: 11400000, guid: 891d2ee9e94d8914ca774f954c696fbe, type: 2}
+  secondaryBehavior:
+  - {fileID: 11400000, guid: 3079bb3a476fe2d4caedcfafa7e11376, type: 2}
+  castTime: 0.3
+  straightRange: 10
+  tileCastedReach: 0
+  tileCastTargetempty: 1
+  AoELength: 0
+  aoeShape: 0
+  selfAoE: 0

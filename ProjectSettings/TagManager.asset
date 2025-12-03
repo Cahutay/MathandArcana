@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - modifyPanel
+  - inventorySlot
+  - BIG
+  - Smol
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Enemy
+  - Water
+  - UI
+  - WallTiles
+  - DestrucObj
+  - Projectiles
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Wall/tiles
+    uniqueID: 1375790473
+    locked: 0
+  - name: Highlights
+    uniqueID: 817462367
+    locked: 0
+  - name: Characters
+    uniqueID: 1401717583
+    locked: 0
+  - name: Items
+    uniqueID: 1621364431
+    locked: 0
+  - name: Projectiles
+    uniqueID: 594539661
+    locked: 0
+  - name: Effects
+    uniqueID: 477361033
+    locked: 0
+  - name: impacts
+    uniqueID: 2770822165
+    locked: 0
+  - name: UI
+    uniqueID: 712551087
+    locked: 0
+  m_RenderingLayers:
+  - Default

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a18a05f20cd194cbb86f6ca1981a39, type: 3}
+  m_Name: EarthWall
+  m_EditorClassIdentifier: 
+  enemyName: EarthWall
+  enemyPrefab: {fileID: 103195630766084039, guid: ad6e04d743099ed4f89026351744240f, type: 3}
+  Mhealth: 20
+  damage: 0
+  footprint:
+    width: 1
+    height: 1
+  attackRange: 1
+  behavior: {fileID: 0}
+  Xpdrop: 0

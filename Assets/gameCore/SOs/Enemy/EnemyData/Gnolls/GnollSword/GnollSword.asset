@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00a18a05f20cd194cbb86f6ca1981a39, type: 3}
+  m_Name: GnollSword
+  m_EditorClassIdentifier: 
+  enemyName: GnollSword
+  enemyPrefab: {fileID: 8078519973605551014, guid: 93c253a8c302c5646bcb7d7e1fab26bd, type: 3}
+  Mhealth: 12
+  damage: 5
+  footprint:
+    width: 1
+    height: 1
+  attackRange: 1
+  behavior: {fileID: 11400000, guid: cac48b1ffb2ee274b870a7e551bb93a7, type: 2}
+  Xpdrop: 20
+  attackAbility: {fileID: 0}
+  enemyElement: 0
+  isNeutralElement: 1

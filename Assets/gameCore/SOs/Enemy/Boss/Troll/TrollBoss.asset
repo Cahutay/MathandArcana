@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93fe304c5273d3a4f9b30aa4f8088177, type: 3}
+  m_Name: TrollBoss
+  m_EditorClassIdentifier: 
+  aggression: 0.848
+  intelligence: 0.555
+  mobility: 0.498
+  movementPattern: {fileID: 11400000, guid: e01d96d1d55fd1141b2e72bf1c6eb2bc, type: 2}
+  abilities:
+  - {fileID: 11400000, guid: 48954348a31d0bc47a42afb3c296887d, type: 2}
+  - {fileID: 11400000, guid: 6449de55d92e64f4ea6b2f1c266e606a, type: 2}
+  lowHealthThreshold: 0.3
+  dangerThreshold: 0.7
+  maxFlankingDistance: 3
+  phases: []
+  logPhaseTransitions: 1
+  phaseTransitionDelay: 0.5

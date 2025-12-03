@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb3bc327bfc40b64698d87a18f03d4b2, type: 3}
+  m_Name: Whirlwind
+  m_EditorClassIdentifier: 
+  spellName: Whirlwind
+  description: Blows a stong gust of wind that pierces but the strongests of walls.
+  spelltype: {fileID: 6677695112860306145, guid: 6c766c6f2c71e4c44812c2b08183e3d2, type: 3}
+  icon: {fileID: -3416164844579736326, guid: 3f7cf0c70c41a8e48a8660071edb2ef1, type: 3}
+  damage: 2
+  manaCost: 15
+  cooldown: 1
+  element: 2
+  elementicon: {fileID: 4740130523535215809, guid: a4a2619cc9928444184cd4e9ec45a526, type: 3}
+  spellType: 2
+  spelltier: 1
+  projectilePrefab: {fileID: 8928454488839716950, guid: 36a1d6ede302b554eb69eec7baaddf06, type: 3}
+  muzzleFirePrefab: {fileID: 5347921884655063485, guid: 788a9ad6d63a989478ecd931d380bb1f, type: 3}
+  impactVFXPrefab: {fileID: 8236195588041325487, guid: ce763c89464e9dd4981e6cf567f686be, type: 3}
+  animationTriggerName: Casted
+  behavior: {fileID: 11400000, guid: dc9d06a81c99f3d4c84ec28b825165a8, type: 2}
+  secondaryBehavior:
+  - {fileID: 11400000, guid: d11d946187ca1704f92497418adc4757, type: 2}
+  castTime: 0.3
+  straightRange: 3
+  tileCastedReach: 3
+  tileCastTargetempty: 1
+  AoELength: 3
+  aoeShape: 2
+  selfAoE: 1

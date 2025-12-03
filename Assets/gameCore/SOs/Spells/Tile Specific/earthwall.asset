@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb3bc327bfc40b64698d87a18f03d4b2, type: 3}
+  m_Name: earthwall
+  m_EditorClassIdentifier: 
+  spellName: Earthwall
+  description: 
+  spelltype: {fileID: -4602669865874006941, guid: 0879fc597bebab847b3e6d8e7bea593f, type: 3}
+  icon: {fileID: -658152947543965236, guid: 3f7cf0c70c41a8e48a8660071edb2ef1, type: 3}
+  damage: 0
+  manaCost: 10
+  cooldown: 2
+  element: 3
+  elementicon: {fileID: 5759542925967866946, guid: 91a7d0da8f9c6c2438ad0c5d3d230ebf, type: 3}
+  spellType: 1
+  spelltier: 1
+  projectilePrefab: {fileID: 8237548734383027907, guid: 414c273c9e0bc4649a9d36320eb28f5c, type: 3}
+  muzzleFirePrefab: {fileID: 0}
+  impactVFXPrefab: {fileID: 4052111914046834819, guid: 1798c446885a08c48bc33c4d96eb0b63, type: 3}
+  animationTriggerName: casted
+  behavior: {fileID: 11400000, guid: ba055f86a0a8f97499a8856343ec2667, type: 2}
+  secondaryBehavior:
+  - {fileID: 11400000, guid: 772428e52892f324db489916af65c6b5, type: 2}
+  castTime: 0.3
+  straightRange: 0
+  tileCastedReach: 6
+  tileCastTargetempty: 1
+  AoELength: 0

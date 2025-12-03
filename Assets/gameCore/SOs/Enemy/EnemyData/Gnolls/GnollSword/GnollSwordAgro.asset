@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a198e9b89d0a6a4c94a63f1a01f40fc, type: 3}
+  m_Name: GnollSwordAgro
+  m_EditorClassIdentifier: 
+  aggression: 0.91
+  intelligence: 0.41
+  mobility: 0.76
+  movementPattern: {fileID: 11400000, guid: cb4a19c4bd4aff049a6b67977b59f442, type: 2}
+  abilities:
+  - {fileID: 11400000, guid: ae732b7b59c5d1747b5919a489d468ff, type: 2}
+  lowHealthThreshold: 0.3
+  dangerThreshold: 0.7
+  maxFlankingDistance: 2

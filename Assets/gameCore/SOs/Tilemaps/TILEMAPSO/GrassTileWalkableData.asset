@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffa2be2edb855f54ab3dd9dc8ad39594, type: 3}
+  m_Name: GrassTileWalkableData
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: 2d8653444d44d41458375de06b7dc8fe, type: 2}
+  - {fileID: 11400000, guid: 3fc46b99969086f489db6294568fbc9e, type: 2}
+  - {fileID: 11400000, guid: 25946be89aa0fd24d80162621cefb1ab, type: 2}
+  - {fileID: 11400000, guid: ac56b2cb4168bb54394cf9a80d428027, type: 2}
+  - {fileID: 11400000, guid: 0853ca2bfa4908948b59bab0c3b361a0, type: 2}
+  - {fileID: 11400000, guid: 697d125c3e6a8654d9e21447e998f336, type: 2}
+  - {fileID: 11400000, guid: 67cebbe2304ecf540b1e8d24b4a16339, type: 2}
+  - {fileID: 11400000, guid: b8bd7ac5c8663404ab4ce1f8e1a92713, type: 2}
+  - {fileID: 11400000, guid: 4863d4e9f98bd71498ae92c25e4a4fa8, type: 2}
+  - {fileID: 11400000, guid: 0016294ac2608c143ab0ecc5f249b4b7, type: 2}
+  - {fileID: 11400000, guid: 12cadd544fdb2ab488bf4789fc54fce7, type: 2}
+  - {fileID: 11400000, guid: 859c2c695ce4bce469c93862c9d6c37b, type: 2}
+  isWalkable: 1
+  isPortal: 0
+  destinationScene: 
+  stepSounds:
+  - {fileID: 8300000, guid: 8a7db4eb1abe52c44a69a5310d15edb9, type: 3}
+  - {fileID: 8300000, guid: 9320144689da91a4fa0615762bd58fcf, type: 3}
+  usePitchVariation: 1
+  pitchVariationAmount: 0.3

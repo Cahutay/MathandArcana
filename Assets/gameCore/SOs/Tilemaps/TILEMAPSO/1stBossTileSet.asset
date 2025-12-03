@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffa2be2edb855f54ab3dd9dc8ad39594, type: 3}
+  m_Name: 1stBossTileSet
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: fab84639d3c7dce4494873603b098ab1, type: 2}
+  - {fileID: 11400000, guid: d252a0dbc72948143935341b565b418a, type: 2}
+  - {fileID: 11400000, guid: 6d526a28aef894a46bdd11f3de3fc4f8, type: 2}
+  - {fileID: 11400000, guid: 4b5f6f34453a03c4a9397d60bd1a635e, type: 2}
+  - {fileID: 11400000, guid: 59b1ca2345c69d141842a2629d071ba9, type: 2}
+  - {fileID: 11400000, guid: 4767c3ed50c66ef4baf1dc44e1451cb3, type: 2}
+  - {fileID: 11400000, guid: fde8d0e909755ed4189fc38ebfaf192b, type: 2}
+  - {fileID: 11400000, guid: af2ba4ba32d64434bb322637f98591c4, type: 2}
+  - {fileID: 11400000, guid: dc5103eae0aa1504a8eaad7f11677c52, type: 2}
+  - {fileID: 11400000, guid: 0799871d1c7a8184aaa68ab1e2ebf1d6, type: 2}
+  - {fileID: 11400000, guid: 41f704f30f68beb4a932c2f765fa372e, type: 2}
+  - {fileID: 11400000, guid: 062d6b71cd043af4e91c2493ce0ee42b, type: 2}
+  - {fileID: 11400000, guid: 923350f3b2d87c94a939e95a3c3019af, type: 2}
+  isWalkable: 1
+  isNPC: 0
+  npcID: 
+  isPortal: 0
+  drPortal: 0
+  destinationScene: 
+  destinationSpawnPoint: {x: 0, y: 0, z: 0}
+  stepSounds: []
+  usePitchVariation: 0
+  pitchVariationAmount: 0.1

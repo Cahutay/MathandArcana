@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56e4fd45da3359641aaab0a7a9aa4bd7, type: 3}
+  m_Name: ProfEuclid4
+  m_EditorClassIdentifier: 
+  npcText: You can also cast Spells by clicking on a tile and pressing the "Cast"
+    button, then choose a spell and hit the confirm button.
+  npcPortrait: {fileID: 21300000, guid: 10a5fae148b1bc147aceeba167931962, type: 3}
+  voiceClip: {fileID: 8300000, guid: 4f720592d57f3084385d7e06a9298006, type: 3}
+  videoClip: {fileID: 32900000, guid: dbf103c84fc3c654c83cf90012cd3f08, type: 3}
+  loopVideo: 1
+  playerResponses:
+  - responseText: Ok
+    nextNode: {fileID: 11400000, guid: 3da042d8bd2d63345aedf6ff556661c9, type: 2}
+    conditionKey: 
+  isEndNode: 0
+  autoContinue: 0
+  autoContinueDelay: 2

@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2504192704610874493
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.6541722
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3.1097233
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.62
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 954291662594171087, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1701043346160795780, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_Name
+      value: Smoke Wraith
+      objectReference: {fileID: 0}
+    - target: {fileID: 3924369277890898825, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: -7341010158395147766, guid: ae189e71bf8c72b489461d2d70e8147b, type: 3}
+    - target: {fileID: 4923538434622911728, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -85713973549914899, guid: ae189e71bf8c72b489461d2d70e8147b, type: 3}
+    - target: {fileID: 6606312484206832011, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_Size.x
+      value: 0.43025094
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606312484206832011, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_Size.y
+      value: 0.6926176
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606312484206832011, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.007883549
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606312484206832011, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.42237356
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606312484206832011, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.x
+      value: 0.47368422
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606312484206832011, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.y
+      value: -0.13846155
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606312484206832011, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 6606312484206832011, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 0.65
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f9a3ab412d2a72a4889d6bea83399f1d, type: 3}

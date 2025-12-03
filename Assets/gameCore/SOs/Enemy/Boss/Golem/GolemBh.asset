@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93fe304c5273d3a4f9b30aa4f8088177, type: 3}
+  m_Name: GolemBh
+  m_EditorClassIdentifier: 
+  aggression: 0.94
+  intelligence: 0.68
+  mobility: 0.692
+  movementPattern: {fileID: 11400000, guid: 8f2a4fa82e135a74c9432bfd96b1e8c9, type: 2}
+  abilities:
+  - {fileID: 0}
+  lowHealthThreshold: 0
+  dangerThreshold: 0
+  maxFlankingDistance: 3
+  phases:
+  - phaseName: Mana
+    healthThreshold: 1
+    phaseAbilities:
+    - {fileID: 11400000, guid: 0f5a17c5e87633045946b0fd91c0a7af, type: 2}
+    - {fileID: 11400000, guid: b7d6721f3b42da74294155a8669c2504, type: 2}
+    phaseMovementPattern: {fileID: 11400000, guid: 8f2a4fa82e135a74c9432bfd96b1e8c9, type: 2}
+    phaseAggression: 0.8
+    phaseIntelligence: 0.09
+    phaseMobility: 0.73
+    phaseTransitionMessage: 
+    triggerVisualEffect: 0
+  - phaseName: Fire
+    healthThreshold: 0.8
+    phaseAbilities:
+    - {fileID: 11400000, guid: 7451a484c602681418e44cb2297e76ff, type: 2}
+    - {fileID: 11400000, guid: d220bbc174d63dd469e2b35198de5436, type: 2}
+    - {fileID: 11400000, guid: 1514d88d7bafd284c80d747a7a1b43c3, type: 2}
+    phaseMovementPattern: {fileID: 0}
+    phaseAggression: 0.94
+    phaseIntelligence: 0.68
+    phaseMobility: 0
+    phaseTransitionMessage: 
+    triggerVisualEffect: 0
+  - phaseName: Earth
+    healthThreshold: 0.6
+    phaseAbilities:
+    - {fileID: 11400000, guid: 327b0c9fe5940d245b1b29688561e06c, type: 2}
+    - {fileID: 11400000, guid: ab761de24a5dd374dbfb426bf6aa9fcc, type: 2}
+    - {fileID: 11400000, guid: 557f449ad218ec64e92318dc6011f700, type: 2}
+    phaseMovementPattern: {fileID: 0}
+    phaseAggression: 0.94
+    phaseIntelligence: 0.68
+    phaseMobility: 0
+    phaseTransitionMessage: 
+    triggerVisualEffect: 0
+  - phaseName: Water
+    healthThreshold: 0.4
+    phaseAbilities:
+    - {fileID: 11400000, guid: 696028b6ee3afbe40b23c1acd0fa9a99, type: 2}
+    - {fileID: 11400000, guid: 8c5e2b63318965f4990528770fc795fb, type: 2}
+    phaseMovementPattern: {fileID: 0}
+    phaseAggression: 0.94
+    phaseIntelligence: 0.8
+    phaseMobility: 0
+    phaseTransitionMessage: 
+    triggerVisualEffect: 0
+  - phaseName: Ice
+    healthThreshold: 0.2
+    phaseAbilities:
+    - {fileID: 11400000, guid: bd4e1a2749554b249a2d7174f2f42fdb, type: 2}
+    - {fileID: 11400000, guid: a73c5016d06f81348a3b32123d9784b6, type: 2}
+    phaseMovementPattern: {fileID: 0}
+    phaseAggression: 0.94
+    phaseIntelligence: 0.68
+    phaseMobility: 0
+    phaseTransitionMessage: 
+    triggerVisualEffect: 0
+  logPhaseTransitions: 1
+  phaseTransitionDelay: 0.5
+  capDamageToPhase: 1

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffa2be2edb855f54ab3dd9dc8ad39594, type: 3}
+  m_Name: HousetoBasement
+  m_EditorClassIdentifier: 
+  tiles:
+  - {fileID: 11400000, guid: c3c257b95de885041a8bc3b5ad805dcf, type: 2}
+  - {fileID: 11400000, guid: c313f694abae3ef48a175b041ecc090a, type: 2}
+  - {fileID: 11400000, guid: 745a736c8f2e1964c8ba45fa6b1aa2f5, type: 2}
+  - {fileID: 11400000, guid: 428beb49445ea7c489e2ddcf758a735f, type: 2}
+  - {fileID: 11400000, guid: 488a72b5e8eeedd48a2ee6c8eefaadbc, type: 2}
+  - {fileID: 11400000, guid: 05efe7842d3e6834bb7403bc699dab54, type: 2}
+  - {fileID: 11400000, guid: c2ef2416026fab24bbad80a55e30c2ca, type: 2}
+  - {fileID: 11400000, guid: 2cdf26eaaf633f046aed61329f40497f, type: 2}
+  - {fileID: 11400000, guid: f6a6b095195c41f429c09d958538be97, type: 2}
+  - {fileID: 11400000, guid: d0af283969ce12744be5dfc02ea0f01e, type: 2}
+  - {fileID: 11400000, guid: f948d4c1c870a894a95f1736f8e34822, type: 2}
+  - {fileID: 11400000, guid: 7e32a47aac41dc14d932dea95367c306, type: 2}
+  isWalkable: 1
+  isPortal: 1
+  destinationScene: Basement
+  destinationSpawnPoint: {x: 6, y: -10, z: 0}
+  stepSounds: []
+  usePitchVariation: 0
+  pitchVariationAmount: 0.1

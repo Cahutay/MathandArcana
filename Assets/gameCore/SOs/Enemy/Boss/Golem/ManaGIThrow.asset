@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fc9a0c7a28da794b9f00592e0bf20a5, type: 3}
+  m_Name: ManaGIThrow
+  m_EditorClassIdentifier: 
+  abilityName: Ice Slash
+  description: 
+  cooldownTurns: 3
+  range: 6
+  healthThreshold: 0
+  dangerThreshold: 0
+  requiresLineOfSight: 1
+  canUseWhileStunned: 0
+  attempt: 1
+  turns: 2
+  pattern: 0
+  projectilePrefab: {fileID: 7077703602519063295, guid: b587aa791c968e24f98ecc84ca798ea4, type: 3}
+  projectileSpeed: 10
+  damage: 5
+  spawnDelay: 0.4
+  projectileWidth: 2
+  canCollideWithObstacles: 1
+  canCollideWithSummonedWalls: 1
+  aoeRadius: 0
+  projectileCount: 4
+  lineCount: 3
+  gapSize: 1
+  staggerDelay: 0

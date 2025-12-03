@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56e4fd45da3359641aaab0a7a9aa4bd7, type: 3}
+  m_Name: VagrantDefault
+  m_EditorClassIdentifier: 
+  npcText: Oh ho a new face? welcome, dont worry im not any harm just a vagrant hanging
+    about. why are you here anyway.
+  npcPortrait: {fileID: 1466054810870502130, guid: 1f54a69605b243e4790af2774fb8d29c, type: 3}
+  voiceClip: {fileID: 0}
+  videoClip: {fileID: 0}
+  loopVideo: 0
+  playerResponses:
+  - responseText: '*explain*'
+    nextNode: {fileID: 11400000, guid: d421fe0f4218b2943b47769022852230, type: 2}
+    conditionKey: 
+    setFlagKey: 
+    setFlagValue: 0
+  onCompleteFlagKey: 
+  onCompleteFlagValue: 1
+  startsQuest: 0
+  questID: 
+  questTitle: 
+  questDescription: 
+  questObjectives: []
+  rewardXP: 0
+  rewardSpell: {fileID: 0}
+  useSpellSelectionUI: 0
+  onQuestCompleteFlagKey: 
+  onQuestCompleteFlagValue: 1
+  isEndNode: 0
+  autoContinue: 0
+  autoContinueDelay: 2

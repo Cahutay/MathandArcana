@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48ffb820014f02041b9e65cb3361e2d6, type: 3}
+  m_Name: EarthWallSpawn
+  m_EditorClassIdentifier: 
+  wallPrefb: {fileID: 103195630766084039, guid: ad6e04d743099ed4f89026351744240f, type: 3}
+  wallData: {fileID: 11400000, guid: b388f4dc3da28324283839e4e9871009, type: 2}
